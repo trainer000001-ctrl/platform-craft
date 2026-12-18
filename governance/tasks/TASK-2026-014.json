@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-014",
+  "planId": "PLAN-2026-005",
+  "title": "Expose /api/v1/corpus/* Endpoints & Interactive Corpus Matrix Scoring Console",
+  "description": "Add validated REST endpoints for corpus overview, 4-scripture search, and real-time work item scoring, then render the interactive Divine Corpus & Scoring Matrix Console in apps/ops.",
+  "addonScope": "apps/ops",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T23:22:00Z",
+  "updatedAt": "2026-12-17T23:35:00Z",
+  "startedAt": "2026-12-17T23:32:30Z",
+  "completedAt": "2026-12-17T23:34:45Z",
+  "dependsOn": ["TASK-2026-013"],
+  "deliverables": [
+    "apps/api/src/router.ts",
+    "apps/ops/src/lib/apiClient.ts",
+    "apps/ops/src/components/DivineCorpusModal.tsx",
+    "apps/ops/src/components/TopBar.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T23:34:50Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "intelligence",
+    "corpusIds": ["QUR-042-038", "QUR-049-006", "ZAB-PSA-119-105", "INJ-LUK-16-10"],
+    "ontologyIds": ["ONT-TABAYYUN", "ONT-SHURA", "ONT-MIZAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.7,
+      "amanahSecurity": 4.6,
+      "kitabahAuditability": 4.8,
+      "mizanPrecision": 4.7,
+      "ihsanImpact": 4.6,
+      "weightedScore": 93.7,
+      "grade": "S"
+    },
+    "rationale": "Equips human executives and autonomous agents with transparent live inspection and real-time scoring against the 4-scripture corpus."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CRAFT Company OS",
+  "description": "An Operating System for Running a Company — unified Command Center for organization, workflows, AI agents, engineering delivery, health, and operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

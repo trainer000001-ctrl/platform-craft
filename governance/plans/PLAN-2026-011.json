@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-011",
+  "title": "Phase UI-01 Hardening: Design Token Completeness, Resizable Record Inspector, Dynamic Addon Nav & App Modularization",
+  "summary": "Complete Phase UI-01 foundation and shell polish: semantic focus/selection/state/chart/typography/geometry/elevation tokens, xl-docked resizable ContextualInspectorDrawer with live record hydration/relations/actions and Cmd/Ctrl+J toggle, AddonNavItem surfaceId/domainGroup discovery across all 7 addons, aligned workspace financial scope filters, modularized App.tsx hooks, and full browser/unit/a11y verification.",
+  "owner": "Enterprise Architecture & Design Systems Board",
+  "status": "completed",
+  "targetRelease": "v2.3.1",
+  "createdAt": "2026-12-18T12:15:00Z",
+  "updatedAt": "2026-12-18T14:08:00Z",
+  "adrRefs": ["ADR-0011"],
+  "taskIds": ["TASK-2026-038"],
+  "acceptanceCriteria": [
+    "Orphaned legacy components/InspectorContent.tsx deleted and semantic focus, selection, interaction states, 6-color data-viz, typography scale, geometry, elevation, and motion tokens exported cleanly in @craft/design-tokens",
+    "ContextualInspectorDrawer docks cleanly beside desktop Workbench at xl+, supports 380px/520px width resize, restores focus on Escape, toggles Co-Pilot via Cmd/Ctrl+J, and hydrates live record summary properties, relations, smart buttons, and authorized actions",
+    "All 7 addon packages declare AddonNavItem surfaceId/domainGroup consumed dynamically by WorkbenchSurface, and workspaceScope filters align strictly with addon-finance ledger categories",
+    "App.tsx composes cleanly via useAuthSession, useWorkspaceNavigation, and useWorkbenchData hooks with 0 tsc/eslint errors, 100% Vitest + vitest-axe pass, and verified Playwright captures across 1440x900, 1024x768, and 390x844"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": [
+      "QUR-067-003",
+      "QUR-002-282",
+      "QUR-004-058",
+      "INJ-LUK-14-28"
+    ],
+    "ontologyIds": [
+      "ONT-ITQAN",
+      "ONT-KITABAH",
+      "ONT-AMANAH",
+      "ONT-MIZAN"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 5.0,
+      "weightedScore": 97.9,
+      "grade": "S"
+    },
+    "rationale": "Synthesizes token discipline and zero-defect craftsmanship (Itqan), honest finance scope alignment (Mizan), live record traceability in the Contextual Inspector (Kitabah), and least-privilege action gating (Amanah)."
+  }
+}

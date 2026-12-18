@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-015",
+  "planId": "PLAN-2026-006",
+  "title": "Phase 1: Odoo-Parity ORM Engine, _inherit/_inherits Registry, CraftEnv, Magic Columns & Domain AST",
+  "description": "Implement CraftModel/AbstractModel/TransientModel archetypes, topological _inherit and _inherits merging in ModelRegistry, immutable CraftEnv execution context, magic audit columns (createUid/writeUid/createDate/writeDate/active/companyId), full write/unlink/archive CRUD, and parameterized Polish-notation Domain query compilation.",
+  "addonScope": "packages/addon-base",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T00:50:10Z",
+  "updatedAt": "2026-12-18T01:22:00Z",
+  "startedAt": "2026-12-18T00:55:00Z",
+  "completedAt": "2026-12-18T01:02:00Z",
+  "dependsOn": [],
+  "deliverables": [
+    "packages/addon-base/src/orm/modelRegistry.ts",
+    "packages/addon-base/src/orm/craftEnv.ts",
+    "packages/addon-base/src/orm/domainCompiler.ts",
+    "packages/addon-base/src/orm/ormEngine.test.ts",
+    "apps/api/src/kernel/AddonKernel.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T01:21:10Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-067-003", "QUR-002-282", "INJ-LUK-14-28"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH", "ONT-MIZAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.7,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.7,
+      "weightedScore": 96.0,
+      "grade": "S"
+    },
+    "rationale": "Establishes deterministic composable model inheritance, parameterized Domain AST safety, and universal magic audit timestamps across every entity."
+  }
+}

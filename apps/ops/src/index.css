@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "../../../packages/design-tokens/src/tokens.css";
+
+@theme {
+  --font-display: var(--craft-font-display);
+  --font-sans: var(--craft-font-sans);
+  --font-mono: var(--craft-font-mono);
+  --radius-sm: var(--craft-radius-sm);
+  --radius-md: var(--craft-radius-md);
+  --radius-lg: var(--craft-radius-lg);
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--craft-font-sans);
+    background-color: var(--craft-surface-canvas);
+    color: var(--craft-text-primary);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--craft-selection-bg);
+    color: var(--craft-selection-text);
+  }
+
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: var(--craft-border-width-focus) solid var(--craft-focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--craft-surface-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--craft-surface-interactive);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--craft-border-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

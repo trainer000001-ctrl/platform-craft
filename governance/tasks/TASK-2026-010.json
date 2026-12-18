@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-010",
+  "planId": "PLAN-2026-004",
+  "title": "Build Strategic Radar Addon (packages/addon-radar) for Competitors & Opportunities",
+  "description": "Create an Odoo-style MikroORM addon tracking competitor benchmarks, 6-source research signals, and scored Blue Ocean opportunities directly inside the Metadata UI.",
+  "addonScope": "packages/addon-radar",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "ready",
+  "createdAt": "2026-12-17T23:14:00Z",
+  "updatedAt": "2026-12-17T23:14:30Z",
+  "startedAt": null,
+  "completedAt": null,
+  "dependsOn": ["TASK-2026-009"],
+  "deliverables": [
+    "packages/addon-radar/package.json",
+    "packages/addon-radar/src/index.ts"
+  ],
+  "gateEvidence": [],
+  "corpusRef": {
+    "domain": "strategy",
+    "corpusIds": ["QUR-059-018", "QUR-005-048", "INJ-LUK-14-28"],
+    "ontologyIds": ["ONT-MUHASABAH", "ONT-MIZAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.5,
+      "amanahSecurity": 4.2,
+      "kitabahAuditability": 4.5,
+      "mizanPrecision": 4.4,
+      "ihsanImpact": 4.7,
+      "weightedScore": 89.0,
+      "grade": "A"
+    },
+    "rationale": "Strategic Radar addon scores competitor gaps and market opportunities via quantitative Mizan criteria."
+  }
+}

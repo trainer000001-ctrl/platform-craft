@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-010",
+  "title": "CRAFT Living Workspace — Five-Surface Experience Architecture, Visual DNA & UI Engine Modernization",
+  "summary": "Design and incrementally implement CRAFT's next-generation Five-Surface Living Workspace OS (Command Deck, Workbench, Canvas, Observatory, Studio), unifying design tokens, adopting React Aria + Motion LazyMotion + TanStack Virtual + lazy @xyflow/react + elkjs, fixing cosmetic workspace switching, and introducing automated WCAG 2.2 AA and Playwright frontend gates without replacing the existing ORM/addon engine.",
+  "owner": "Enterprise Architecture & Design Systems Board",
+  "status": "completed",
+  "targetRelease": "v2.3.0",
+  "createdAt": "2026-12-18T04:40:00Z",
+  "updatedAt": "2026-12-18T07:38:00Z",
+  "adrRefs": ["ADR-0011"],
+  "taskIds": [
+    "TASK-2026-032",
+    "TASK-2026-033",
+    "TASK-2026-034",
+    "TASK-2026-035",
+    "TASK-2026-036",
+    "TASK-2026-037"
+  ],
+  "acceptanceCriteria": [
+    "Complete Phase UI-00 blueprint package (5 docs/ui/* specifications + ADR-0011) grounded in verified source traceability and live six-source strategic research",
+    "Five-Surface WorkspaceShell replaces legacy TopBar, LeftSidebar, permanent RightRail, and competing Command Center / Executive Overview views with zero duplicated navigation",
+    "Workspace switching (activeWorkspaceId) operates as a real URL-backed operational scope filter across Command Deck, Workbench webSearchRead domains, and Agent Fleet for all seeded organizations",
+    "Workbench MetadataModelView and MetadataFormView gain virtualization (@tanstack/react-virtual), keyboard-accessible Kanban drag-and-drop (React Aria), server-pushed custom filters, and dynamic field expressions",
+    "Lazy-loaded @craft/canvas package (@xyflow/react + elkjs) delivers interactive Workflow DAG, Agent Topology, 8-Node Divine Ontology, and Org Hierarchy lenses with 0 KB impact on non-Canvas surfaces",
+    "Automated vitest + @testing-library/react + vitest-axe WCAG 2.2 AA and Playwright E2E gates run cleanly inside npm run gate:local and ci-gate.yml"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": [
+      "QUR-067-003",
+      "QUR-002-282",
+      "QUR-042-038",
+      "QUR-004-058",
+      "QUR-049-006",
+      "INJ-LUK-14-28",
+      "ZAB-PSA-119-105"
+    ],
+    "ontologyIds": [
+      "ONT-ITQAN",
+      "ONT-KITABAH",
+      "ONT-SHURA",
+      "ONT-AMANAH",
+      "ONT-TABAYYUN"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 5.0,
+      "weightedScore": 97.9,
+      "grade": "S"
+    },
+    "rationale": "Establishes zero-defect Living Workspace UX engineering (Itqan), honest multi-company and workspace scoping (Amanah), unobstructed audit/ledger clarity (Kitabah), human-in-the-loop AI oversight (Shura), and live license/standards verification (Tabayyun)."
+  }
+}

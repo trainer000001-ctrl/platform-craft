@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-018",
+  "planId": "PLAN-2026-006",
+  "title": "Phase 4: Unified Odoo Web RPC (get_views/web_search_read/onchange) & Full Form, Drag Kanban, Search & Pivot Views",
+  "description": "Expose unified /api/v1/orm/* Web RPC endpoints (get_views, fields_get, web_search_read, web_save, onchange) and upgrade @craft/ui with a full dedicated Form View (statusbar ribbon, notebook tabs, inline one2many lines, right-side Chatter & field audit diffs), drag-and-drop Kanban, Search facets/Group-By, and Pivot/Graph analytics.",
+  "addonScope": "packages/ui",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T00:50:40Z",
+  "updatedAt": "2026-12-18T01:22:00Z",
+  "startedAt": "2026-12-18T01:14:00Z",
+  "completedAt": "2026-12-18T01:21:00Z",
+  "dependsOn": ["TASK-2026-017"],
+  "deliverables": [
+    "apps/api/src/kernel/OrmEngine.ts",
+    "apps/api/src/router.ts",
+    "packages/ui/src/metadata/MetadataFormView.tsx",
+    "packages/ui/src/metadata/ChatterAuditPanel.tsx",
+    "packages/ui/src/metadata/MetadataPivotGraphView.tsx",
+    "packages/ui/src/metadata/MetadataModelView.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T01:21:10Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": ["QUR-067-003", "QUR-016-090", "INJ-LUK-16-10"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-IHSAN", "ONT-KITABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.6,
+      "amanahSecurity": 4.6,
+      "kitabahAuditability": 4.7,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.9,
+      "weightedScore": 94.1,
+      "grade": "S"
+    },
+    "rationale": "Delivers zero-boilerplate Odoo-grade UX across every addon with server-side search, reactive forms, inline relational sub-tables, and transparent Chatter auditability."
+  }
+}

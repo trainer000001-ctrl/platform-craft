@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-036",
+  "planId": "PLAN-2026-010",
+  "title": "Phase UI-04: Observatory Unification, Bilingual EN/ID Corpus Parity & Tier-1 Character Presence Layer",
+  "description": "Unify Observability health, Decision and Field Audit Trails, Governance Ledger, and Corpus Matrix inside 04 — OBSERVATORY with virtualized diff streams and an explicit EN/ID locale switch for Corpus views; implement @craft/ui/presence Tier-1 SVG+Motion AgentCompanionAvatar rigs with optional lazy Rive adapter seam and optimize 3.1 MB static raster assets.",
+  "addonScope": "apps/ops",
+  "ownerAgent": "Design Systems & Architecture Agent",
+  "priority": "P2",
+  "status": "done",
+  "createdAt": "2026-12-18T04:45:00Z",
+  "updatedAt": "2026-12-18T07:24:00Z",
+  "startedAt": "2026-12-18T07:12:00Z",
+  "completedAt": "2026-12-18T07:24:00Z",
+  "dependsOn": ["TASK-2026-034", "TASK-2026-035"],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T07:23:22Z"
+    }
+  ],
+  "deliverables": [
+    "apps/ops/src/surfaces/ObservatorySurface.tsx",
+    "packages/ui/src/presence/AgentCompanionAvatar.tsx",
+    "packages/ui/src/presence/riveAdapter.ts",
+    "apps/ops/src/components/corpus/CorpusExplorerTab.tsx"
+  ],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": [
+      "QUR-059-018",
+      "QUR-002-282",
+      "QUR-016-090",
+      "ZAB-PSA-090-12"
+    ],
+    "ontologyIds": [
+      "ONT-MUHASABAH",
+      "ONT-KITABAH",
+      "ONT-IHSAN"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.7,
+      "ihsanImpact": 4.9,
+      "weightedScore": 96.8,
+      "grade": "S"
+    },
+    "rationale": "Consolidates system evidence and continuous self-accounting (Muhasabah & Kitabah) while introducing disciplined, watermark-free character presence strictly bounded to approved zones."
+  }
+}

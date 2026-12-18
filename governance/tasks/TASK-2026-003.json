@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-003",
+  "planId": "PLAN-2026-002",
+  "title": "Author Agent Rules, Skills, JSON Schemas & Docs Indexing Engine",
+  "description": "Create AGENTS.md, .agents rules & skills, Draft 2020-12 JSON schemas, SHA-256 docs indexer, and static import boundary checker.",
+  "addonScope": "governance",
+  "ownerAgent": "Executive Assistant",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T22:45:00Z",
+  "updatedAt": "2026-12-17T22:50:00Z",
+  "startedAt": "2026-12-17T22:45:00Z",
+  "completedAt": "2026-12-17T22:49:00Z",
+  "dependsOn": ["TASK-2026-002"],
+  "deliverables": [
+    "AGENTS.md",
+    "governance/policy.json",
+    "schemas/plan.schema.json",
+    "schemas/task.schema.json",
+    "tools/lib/governanceEngine.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T22:49:30Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-002-282", "QUR-004-058", "ZAB-PSA-090-12"],
+    "ontologyIds": ["ONT-KITABAH", "ONT-AMANAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.7,
+      "amanahSecurity": 4.6,
+      "kitabahAuditability": 4.8,
+      "mizanPrecision": 4.7,
+      "ihsanImpact": 4.6,
+      "weightedScore": 93.7,
+      "grade": "S"
+    },
+    "rationale": "Written agent rules, JSON schemas, and SHA-256 docs indexing establish permanent Kitabah governance traceability."
+  }
+}

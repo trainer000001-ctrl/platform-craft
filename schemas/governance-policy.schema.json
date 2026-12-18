@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://craft-os.local/schemas/governance-policy.schema.json",
+  "title": "CRAFT Enterprise Governance Policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "organization",
+    "updatedAt",
+    "boundaryRules",
+    "requiredRootFiles",
+    "requiredAgentRules",
+    "requiredWorkflows"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": "1.0.0" },
+    "organization": { "type": "string" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "addonPrefix": { "type": "string" },
+    "boundaryRules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "description", "sourceGlob", "forbiddenImports"],
+        "properties": {
+          "id": { "type": "string" },
+          "description": { "type": "string" },
+          "sourceGlob": { "type": "string" },
+          "forbiddenImports": { "type": "array", "items": { "type": "string" } },
+          "severity": { "type": "string", "enum": ["error", "warning"] }
+        }
+      }
+    },
+    "requiredRootFiles": { "type": "array", "items": { "type": "string" } },
+    "requiredAgentRules": { "type": "array", "items": { "type": "string" } },
+    "requiredWorkflows": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-005",
+  "planId": "PLAN-2026-003",
+  "title": "Implement Identity, Least-Privilege RBAC & Multi-Tenant Isolation (Amanah)",
+  "description": "Introduce authenticated user/agent sessions, role-based permissions (admin, operator, auditor, agent), and organizationId row scoping across all MikroORM addon models.",
+  "addonScope": "packages/addon-base",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "ready",
+  "createdAt": "2026-12-17T23:08:00Z",
+  "updatedAt": "2026-12-17T23:08:00Z",
+  "startedAt": null,
+  "completedAt": null,
+  "dependsOn": ["TASK-2026-004"],
+  "deliverables": [
+    "packages/addon-base/src/authMiddleware.ts",
+    "apps/api/src/router.ts",
+    "docs/adr/0006-rbac-and-tenant-isolation.md"
+  ],
+  "gateEvidence": [],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": ["QUR-004-058", "QUR-028-026", "TAU-EXO-18-21"],
+    "ontologyIds": ["ONT-AMANAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.5,
+      "amanahSecurity": 4.7,
+      "kitabahAuditability": 4.6,
+      "mizanPrecision": 4.4,
+      "ihsanImpact": 4.5,
+      "weightedScore": 90.8,
+      "grade": "A"
+    },
+    "rationale": "Least-privilege RBAC and tenant row scoping enforce Amanah trusteeship over organizational assets."
+  }
+}

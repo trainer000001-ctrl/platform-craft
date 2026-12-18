@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-007",
+  "title": "Many2many Relations, Odoo SearchBar Facets, Agent ORM Proposals & Real-Time SSE Stream",
+  "summary": "Expand Many2many tag relations and cross-module Many2one links with click-through across all addons, deliver Odoo SearchBar facet filters and GroupBy list buckets, enable Gemini AI agents to propose Corpus-gated ORM mutations applied interactively in the Agent Drawer, and stream live activities via authenticated SSE.",
+  "owner": "Enterprise Kernel & Operations UI",
+  "status": "completed",
+  "targetRelease": "v2.0.0",
+  "createdAt": "2026-12-18T01:30:00Z",
+  "updatedAt": "2026-12-18T01:52:00Z",
+  "adrRefs": ["ADR-0006", "ADR-0007"],
+  "taskIds": ["TASK-2026-019", "TASK-2026-020", "TASK-2026-021"],
+  "acceptanceCriteria": [
+    "Many2many fields validate, persist via SQLite *Json columns, hydrate as string arrays, match Polish domain queries, and log readable field-level audit diffs",
+    "All operational addons declare cross-module Many2one links, Many2many tags, searchFilters presets, and groupByOptions rendered with Odoo SearchBar facets and click-through",
+    "AI Agents propose Corpus-gated ORM mutations applied via POST /api/v1/agents/:id/apply-action with RBAC + Corpus Gate enforcement and interactive drawer controls",
+    "Authenticated GET /api/v1/events/stream pushes live activities via Bearer-authenticated fetch ReadableStream SSE alongside Admin User Group editing"
+  ],
+  "requiredGates": ["local", "ci", "security"],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": ["QUR-002-282", "QUR-004-058", "QUR-016-090", "QUR-042-038", "INJ-LUK-16-10"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH", "ONT-AMANAH", "ONT-SHURA", "ONT-MUHASABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.9,
+      "weightedScore": 96.7,
+      "grade": "S"
+    },
+    "rationale": "Combines relational Kitabah auditability across Many2many tags, Shura/Amanah human approval over AI-proposed ORM actions, and transparent real-time operational observability."
+  }
+}

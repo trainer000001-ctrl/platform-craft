@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-038",
+  "planId": "PLAN-2026-011",
+  "title": "Deliver Phase UI-01 Semantic Token Foundation, Docked Resizable Record Inspector, AddonNavItem Discovery & Hook Decomposition",
+  "description": "Expand @craft/design-tokens (focus, selection, state ramps, chart palette, type scale, geometry, elevation, z-index), add Cmd/Ctrl+J Co-Pilot toggle, xl-docked resizable ContextualInspectorDrawer with record hydration/relations/actions, AddonNavItem surfaceId/domainGroup across all 7 addons, aligned finance scope filters, decomposed App.tsx hooks, updated docs, and Playwright multi-viewport verification.",
+  "addonScope": "apps/ops",
+  "ownerAgent": "Design Systems & Shell Engineer",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T12:20:00Z",
+  "startedAt": "2026-12-18T12:25:00Z",
+  "updatedAt": "2026-12-18T14:08:00Z",
+  "completedAt": "2026-12-18T14:08:00Z",
+  "dependsOn": ["TASK-2026-037"],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T14:08:00Z"
+    },
+    {
+      "gate": "ci",
+      "passed": true,
+      "verifiedAt": "2026-12-18T14:08:00Z"
+    }
+  ],
+  "deliverables": [
+    "packages/design-tokens/src/tokens.css",
+    "packages/design-tokens/src/index.ts",
+    "packages/ui/src/shell/ContextualInspectorDrawer.tsx",
+    "packages/ui/src/shell/TopContextBar.tsx",
+    "packages/ui/src/shell/WorkspaceShell.tsx",
+    "apps/ops/src/hooks/useAuthSession.ts",
+    "apps/ops/src/hooks/useWorkspaceNavigation.ts",
+    "apps/ops/src/hooks/useWorkbenchData.ts",
+    "apps/ops/src/surfaces/InspectorContent.tsx",
+    "apps/ops/src/surfaces/WorkbenchSurface.tsx",
+    "apps/ops/src/lib/workspaceScope.ts",
+    "apps/ops/src/App.tsx",
+    "apps/ops/src/__tests__/workspaceShell.test.tsx"
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": [
+      "QUR-067-003",
+      "QUR-016-090",
+      "QUR-002-282",
+      "ZAB-PSA-119-105"
+    ],
+    "ontologyIds": [
+      "ONT-ITQAN",
+      "ONT-IHSAN",
+      "ONT-KITABAH",
+      "ONT-AMANAH"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.9,
+      "weightedScore": 97.1,
+      "grade": "S"
+    },
+    "rationale": "Delivers accessible zero-defect UI foundations (Itqan & Ihsan), truthful record hydration and audit transparency (Kitabah), and RBAC-guarded inspector actions (Amanah)."
+  }
+}

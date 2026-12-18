@@ -1,0 +1,55 @@
+name: Autonomous CI Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci-gate:
+    name: Enterprise CI Gate (Governance, Token Hygiene, Tests, WCAG 2.2 AA, Build, Audit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Run full Enterprise CI Gate (Governance, Token Drift, 15 Unit + Vitest/axe Suites, Vite Build)
+        run: npm run gate:ci
+
+      - name: Publish Gate Summary
+        if: always()
+        run: |
+          if [ -f .data/gate-report-ci.json ]; then
+            echo "## CRAFT Enterprise CI Gate Report" >> "$GITHUB_STEP_SUMMARY"
+            echo '```json' >> "$GITHUB_STEP_SUMMARY"
+            cat .data/gate-report-ci.json >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload timestamped CI Gate report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: craft-ci-gate-report
+          path: .data/gate-report-ci.json
+          if-no-files-found: ignore
+          retention-days: 30

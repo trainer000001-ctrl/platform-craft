@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-029",
+  "planId": "PLAN-2026-009",
+  "title": "Dynamic Lifecycle Hooks, Non-Finance One2many Pipeline Steps & Background ir.cron Scheduler",
+  "description": "Add beforePersistHook registry to CraftModelDef and ModelExtensionDescriptor, implement workflow.pipeline.step in addon-workflow with auto-progress calculation, wire ir.cron background timer to invoke actual registered model methods via recordset, and add cron methods across addons.",
+  "addonScope": "packages/addon-workflow",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T03:20:00Z",
+  "updatedAt": "2026-12-18T04:30:00Z",
+  "startedAt": "2026-12-18T03:20:30Z",
+  "completedAt": "2026-12-18T04:30:00Z",
+  "dependsOn": ["TASK-2026-028"],
+  "deliverables": [
+    "packages/orm-engine/src/types.ts",
+    "packages/addon-workflow/src/index.ts",
+    "packages/addon-finance/src/index.ts",
+    "packages/addon-base/src/index.ts",
+    "apps/api/src/kernel/AddonKernel.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T04:30:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": ["QUR-002-282", "QUR-059-018", "INJ-LUK-14-28"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-MUHASABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.9,
+      "weightedScore": 97.6,
+      "grade": "S"
+    },
+    "rationale": "Automates routine maintenance and pipeline step progressions through pure Odoo-parity ORM hooks and schedulers."
+  }
+}

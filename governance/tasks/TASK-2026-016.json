@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-016",
+  "planId": "PLAN-2026-006",
+  "title": "Phase 2: Persisted ir.* Meta-Models, Relational Field Types (Many2one/One2many/Many2many) & Addon Lifecycle",
+  "description": "Add persisted MikroORM ir.model, ir.model.fields, ir.model.data (external XML-IDs + noupdate), ir.sequence, ir.cron, and ir.module.module lifecycle tables; expand FieldMetadata with relational types (many2one, one2many, many2many), computed/related/inverse descriptors, and addon install/upgrade/uninstall hooks.",
+  "addonScope": "packages/contract",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T00:50:20Z",
+  "updatedAt": "2026-12-18T01:22:00Z",
+  "startedAt": "2026-12-18T01:02:00Z",
+  "completedAt": "2026-12-18T01:08:00Z",
+  "dependsOn": ["TASK-2026-015"],
+  "deliverables": [
+    "packages/contract/src/types.ts",
+    "packages/contract/src/ormTypes.ts",
+    "packages/addon-base/src/ir/irEntities.ts",
+    "packages/addon-finance/src/index.ts",
+    "packages/addon-intelligence/src/index.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T01:21:10Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-002-282", "QUR-083-001", "TAU-EXO-18-21"],
+    "ontologyIds": ["ONT-KITABAH", "ONT-MIZAN", "ONT-ITQAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.6,
+      "amanahSecurity": 4.7,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.7,
+      "weightedScore": 94.7,
+      "grade": "S"
+    },
+    "rationale": "Transforms flat tables into a self-describing relational ERP graph with atomic ir.sequence numbering and idempotent module lifecycle upgrades."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-027",
+  "planId": "PLAN-2026-009",
+  "title": "Harden Security Invariants, Multi-Company Isolation & Partitioned Cookie Session Persistence",
+  "description": "Implement Partitioned HttpOnly SameSite cookie session persistence in apps/api/src/services/authSessionService.ts, add Origin and X-Craft-Client CSRF protection, scope decision audits/notifications/workspaces to request companyId, enforce model ACL on chatter and agent actions, and integrate rate limiter TTL sweep.",
+  "addonScope": "apps/api",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T03:10:00Z",
+  "updatedAt": "2026-12-18T04:30:00Z",
+  "startedAt": "2026-12-18T03:10:30Z",
+  "completedAt": "2026-12-18T04:30:00Z",
+  "dependsOn": ["TASK-2026-026"],
+  "deliverables": [
+    "apps/api/src/services/authSessionService.ts",
+    "apps/api/src/router.ts",
+    "apps/api/src/kernel/AddonKernel.ts",
+    "apps/ops/src/App.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T04:30:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-004-058", "QUR-016-090", "TAU-EXO-18-21"],
+    "ontologyIds": ["ONT-AMANAH", "ONT-MIZAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 5.0,
+      "amanahSecurity": 5.0,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.8,
+      "weightedScore": 98.7,
+      "grade": "S"
+    },
+    "rationale": "Safeguards multi-tenant enterprise boundaries and session integrity across page refreshes with zero credentials leakage."
+  }
+}

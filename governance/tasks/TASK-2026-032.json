@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-032",
+  "planId": "PLAN-2026-010",
+  "title": "Phase UI-00: Complete UX/UI Audit, Five-Surface Blueprint, Visual DNA, Tech Decision Matrix & ADR-0011",
+  "description": "Perform full source-level frontend audit with traceability matrix, verify activeWorkspaceId defect, conduct live 10-candidate technology evaluation and six-source strategic research, author all five docs/ui/* blueprints and ADR-0011, register PLAN-2026-010 with follow-on implementation tasks, synchronize docs/index.json, and verify governance and local gates without altering production code.",
+  "addonScope": "docs-ui-architecture",
+  "ownerAgent": "Design Systems & Architecture Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T04:40:00Z",
+  "updatedAt": "2026-12-18T04:55:00Z",
+  "startedAt": "2026-12-18T04:40:30Z",
+  "completedAt": "2026-12-18T04:55:00Z",
+  "dependsOn": [],
+  "deliverables": [
+    "docs/ui/CRAFT_UI_UX_AUDIT.md",
+    "docs/ui/CRAFT_EXPERIENCE_ARCHITECTURE.md",
+    "docs/ui/CRAFT_VISUAL_DNA.md",
+    "docs/ui/CRAFT_UI_TECHNOLOGY_DECISION.md",
+    "docs/ui/CRAFT_IMPLEMENTATION_ROADMAP.md",
+    "docs/adr/ADR-0011-craft-living-workspace-ui-engine.md",
+    "governance/plans/PLAN-2026-010.json",
+    "docs/index.json",
+    "docs/INDEX.md"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T04:55:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": [
+      "QUR-067-003",
+      "QUR-049-006",
+      "QUR-017-036",
+      "QUR-002-282",
+      "INJ-LUK-14-28",
+      "ZAB-PSA-119-105"
+    ],
+    "ontologyIds": [
+      "ONT-ITQAN",
+      "ONT-TABAYYUN",
+      "ONT-KITABAH",
+      "ONT-SHURA"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 5.0,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.9,
+      "weightedScore": 98.5,
+      "grade": "S"
+    },
+    "rationale": "Delivers verified source-level traceability, live license and WCAG/EU AI Act research (Tabayyun), and an auditable ADR + blueprint foundation (Kitabah & Itqan) prior to any frontend refactor."
+  }
+}

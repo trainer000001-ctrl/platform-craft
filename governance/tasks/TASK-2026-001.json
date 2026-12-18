@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-001",
+  "planId": "PLAN-2026-001",
+  "title": "Build Odoo-Style Addon Kernel & 7 MikroORM v7 Addon Packages",
+  "description": "Implement topological dependency resolution in addon-base and register organization, finance, workflow, intelligence, engineering, and operations addons in AddonKernel.",
+  "addonScope": "packages/addon-base",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T19:10:00Z",
+  "updatedAt": "2026-12-17T21:45:00Z",
+  "startedAt": "2026-12-17T19:15:00Z",
+  "completedAt": "2026-12-17T21:40:00Z",
+  "dependsOn": [],
+  "deliverables": [
+    "packages/addon-base/src/addonResolver.ts",
+    "apps/api/src/kernel/AddonKernel.ts",
+    "apps/api/src/router.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T21:42:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-067-003", "TAU-EXO-18-21"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-AMANAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.6,
+      "amanahSecurity": 4.5,
+      "kitabahAuditability": 4.4,
+      "mizanPrecision": 4.6,
+      "ihsanImpact": 4.7,
+      "weightedScore": 91.1,
+      "grade": "A"
+    },
+    "rationale": "Modular Odoo-style addons and topological dependency resolution fulfill structured delegation and zero-defect architecture."
+  }
+}

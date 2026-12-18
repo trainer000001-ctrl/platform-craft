@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-019",
+  "planId": "PLAN-2026-007",
+  "title": "Many2many Persistence, Domain Matching, Audit Diffs & Cross-Module Relations",
+  "description": "Implement full many2many metadata validation, SQLite *Json persistence and array hydration, Polish-domain array matching, readable field audit diffs, and cross-module Many2one + Many2many fields across organization, workflow, operations, finance, intelligence, and engineering addons.",
+  "addonScope": "packages/addon-base",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T01:30:10Z",
+  "updatedAt": "2026-12-18T01:52:00Z",
+  "startedAt": "2026-12-18T01:31:00Z",
+  "completedAt": "2026-12-18T01:40:00Z",
+  "dependsOn": [],
+  "deliverables": [
+    "packages/contract/src/metadataValidator.ts",
+    "packages/addon-base/src/orm/domainCompiler.ts",
+    "packages/addon-base/src/audit/auditEntities.ts",
+    "apps/api/src/kernel/OrmEngine.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T01:52:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-002-282", "QUR-067-003", "TAU-EXO-18-21"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.7,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.7,
+      "weightedScore": 95.6,
+      "grade": "S"
+    },
+    "rationale": "Preserves strict addon DAG isolation while unifying relational tracking and schema validation."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-037",
+  "planId": "PLAN-2026-010",
+  "title": "Phase UI-05: Studio Consolidation, Addon Schema Inspector & CI Accessibility/E2E Gate Integration",
+  "description": "Decompose monolithic AdminConsoleView into modular 05 — STUDIO sections (Addons & Schema Inspector, Security/RBAC loading all organizations dynamically, Automation, Workspaces & Presence Configurator), retire legacy modals and cassette sidebar card, and integrate Playwright E2E, vitest-axe WCAG 2.2 AA, and token-drift checks into npm run gate:local and ci-gate.yml.",
+  "addonScope": "apps/ops",
+  "ownerAgent": "Governance & QA Agent",
+  "priority": "P2",
+  "status": "done",
+  "createdAt": "2026-12-18T04:45:00Z",
+  "updatedAt": "2026-12-18T07:38:00Z",
+  "startedAt": "2026-12-18T07:24:30Z",
+  "completedAt": "2026-12-18T07:38:00Z",
+  "dependsOn": ["TASK-2026-036"],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T07:37:15Z"
+    }
+  ],
+  "deliverables": [
+    "apps/ops/src/surfaces/StudioSurface.tsx",
+    "tools/govern-check.ts",
+    "tools/lib/gateRunner.ts",
+    ".github/workflows/ci-gate.yml"
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": [
+      "QUR-004-058",
+      "QUR-067-003",
+      "QUR-059-018",
+      "TAU-DEU-19-15"
+    ],
+    "ontologyIds": [
+      "ONT-AMANAH",
+      "ONT-ITQAN",
+      "ONT-MUHASABAH",
+      "ONT-TABAYYUN"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 5.0,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.8,
+      "weightedScore": 98.0,
+      "grade": "S"
+    },
+    "rationale": "Hardens multi-company administration (Amanah) and closes CRAFT's zero-frontend-test gap with automated accessibility, token hygiene, and E2E CI gates (Itqan & Tabayyun)."
+  }
+}

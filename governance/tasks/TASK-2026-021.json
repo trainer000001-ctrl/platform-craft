@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-021",
+  "planId": "PLAN-2026-007",
+  "title": "Odoo SearchBar Facets, Many2one Click-Through, SSE Live Stream & Group Editor",
+  "description": "Upgrade MetadataModelView and MetadataFormView with Odoo-style SearchBar filter facets, Group By list buckets, Many2many tag chips, Many2one click-through navigation, authenticated SSE activity streaming via GET /api/v1/events/stream, and Admin Console group membership editing.",
+  "addonScope": "packages/ui",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T01:30:30Z",
+  "updatedAt": "2026-12-18T01:52:00Z",
+  "startedAt": "2026-12-18T01:47:10Z",
+  "completedAt": "2026-12-18T01:52:00Z",
+  "dependsOn": ["TASK-2026-020"],
+  "deliverables": [
+    "packages/ui/src/metadata/MetadataModelView.tsx",
+    "packages/ui/src/metadata/MetadataFormView.tsx",
+    "packages/ui/src/metadata/MetadataFormModal.tsx",
+    "apps/ops/src/lib/apiClient.ts",
+    "apps/ops/src/App.tsx",
+    "apps/ops/src/components/AdminConsoleView.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T01:52:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": ["QUR-067-003", "QUR-059-018", "INJ-LUK-16-10"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-MUHASABAH", "ONT-IHSAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.7,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.8,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.9,
+      "weightedScore": 95.8,
+      "grade": "S"
+    },
+    "rationale": "Delivers responsive faceted search, direct cross-module navigation, secure header-authenticated streaming, and runtime RBAC group management."
+  }
+}

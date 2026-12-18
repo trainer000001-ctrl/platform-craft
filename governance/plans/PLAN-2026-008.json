@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-008",
+  "title": "Dedicated @craft/orm-engine Package, Slim Odoo-Style Addons & Machine-Auditable Docs/ADR Schemas",
+  "summary": "Extract an Odoo-inspired @craft/orm-engine package featuring CraftModel/CraftRecordset/CraftEnv, two-phase _inherit MRO compilation to MikroORM EntitySchema, Command API, and Domain AST; migrate all 7 workspace addons to the slim Model DSL; and enforce machine-auditable YAML frontmatter, cross-links, and structure schemas for all docs and ADRs.",
+  "owner": "Enterprise Kernel & Architecture Board",
+  "status": "completed",
+  "targetRelease": "v2.1.0",
+  "createdAt": "2026-12-18T02:00:00Z",
+  "updatedAt": "2026-12-18T02:45:00Z",
+  "adrRefs": ["ADR-0007", "ADR-0008", "ADR-0009"],
+  "taskIds": ["TASK-2026-022", "TASK-2026-023", "TASK-2026-024", "TASK-2026-025"],
+  "acceptanceCriteria": [
+    "packages/orm-engine (@craft/orm-engine) provides Odoo-parity fields.*, defineModel, extendModel, CraftModelRegistry, CraftRecordset, CraftEnv, Command, and Domain AST protected by BR-007",
+    "All 7 workspace addons use the slim Model DSL and AddonKernel/SecurityEngine delegate cleanly to @craft/orm-engine",
+    "Every ADR in docs/adr/ and Doc in docs/ passes schemas/adr.schema.json and schemas/doc.schema.json via blocking docs-schema-audit gate check",
+    "Enterprise Governance Console displays real-time Docs & ADR Schema Compliance audit metrics alongside updated architecture and authoring docs"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-002-282", "QUR-067-003", "QUR-004-058", "TAU-EXO-18-21", "INJ-LUK-14-28"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH", "ONT-TABAYYUN", "ONT-AMANAH", "ONT-MUHASABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.9,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.8,
+      "weightedScore": 98.1,
+      "grade": "S"
+    },
+    "rationale": "Establishes modular Odoo-parity ORM decoupling (Itqan) paired with deterministic schema verification for technical documentation and architectural decisions (Kitabah & Tabayyun)."
+  }
+}

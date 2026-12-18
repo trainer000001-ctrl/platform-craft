@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-030",
+  "planId": "PLAN-2026-009",
+  "title": "Deliver Odoo-Parity UX: Sortable Table Headers, Custom Filter Builder, Smart Buttons & Attachment Rail",
+  "description": "Upgrade packages/ui and apps/ops with clickable sortable table column headers, interactive SearchBar custom filter popover builder, relational Smart Button strip on form sheets, dedicated Attachments upload/download panel, and full Admin Console CRUD for ir.rule, res.users password reset/active toggle, and ir.sequence inline editor.",
+  "addonScope": "packages/ui",
+  "ownerAgent": "Frontend Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T03:25:00Z",
+  "updatedAt": "2026-12-18T04:30:00Z",
+  "startedAt": "2026-12-18T03:25:30Z",
+  "completedAt": "2026-12-18T04:30:00Z",
+  "dependsOn": ["TASK-2026-029"],
+  "deliverables": [
+    "packages/ui/src/metadata/MetadataModelView.tsx",
+    "packages/ui/src/metadata/MetadataFormView.tsx",
+    "apps/ops/src/App.tsx",
+    "apps/ops/src/components/AdminConsoleView.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T04:30:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-002-282", "QUR-016-090", "QUR-067-003"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH", "ONT-IHSAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.9,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 5.0,
+      "weightedScore": 98.6,
+      "grade": "S"
+    },
+    "rationale": "Empowers operations users with high-fidelity Odoo ERP interactivity, effortless relational navigation, and live audit tracking."
+  }
+}

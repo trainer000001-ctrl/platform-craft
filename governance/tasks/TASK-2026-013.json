@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-013",
+  "planId": "PLAN-2026-005",
+  "title": "Enforce Rule 06, Corpus JSON Schema & Blocking Scoring Matrix Gate in Local/CI",
+  "description": "Add Rule 06, corpus-grounded-scoring skill, ADR-0006, BR-006 boundary rule, corpusRef schema bindings across all Plans/Tasks, and blocking divine-corpus-scoring check in governanceEngine.",
+  "addonScope": "governance",
+  "ownerAgent": "Executive Assistant",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T23:21:00Z",
+  "updatedAt": "2026-12-17T23:33:00Z",
+  "startedAt": "2026-12-17T23:29:00Z",
+  "completedAt": "2026-12-17T23:32:30Z",
+  "dependsOn": ["TASK-2026-012"],
+  "deliverables": [
+    ".agents/rules/06-divine-corpus-and-scoring-matrix.md",
+    ".agents/skills/corpus-grounded-scoring/SKILL.md",
+    "schemas/corpus-scoring.schema.json",
+    "docs/adr/ADR-0006-divine-ontology-corpus-and-scoring-matrix.md",
+    "tools/lib/governanceEngine.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T23:32:45Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-004-058", "QUR-017-036", "TAU-DEU-16-19"],
+    "ontologyIds": ["ONT-AMANAH", "ONT-KITABAH", "ONT-TABAYYUN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.7,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.6,
+      "ihsanImpact": 4.5,
+      "weightedScore": 94.3,
+      "grade": "S"
+    },
+    "rationale": "Makes corpus citation and minimum 75/100 scoring parity a machine-enforced non-bypassable invariant on every commit and PR."
+  }
+}

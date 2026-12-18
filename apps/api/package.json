@@ -1,0 +1,10 @@
+{
+  "name": "@craft/api",
+  "version": "0.8.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "tsx src/standalone.ts"
+  }
+}

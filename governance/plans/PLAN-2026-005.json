@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-005",
+  "title": "Divine ↔ Ontology ↔ Corpus Engine (Al-Qur'an + 3 Kitab) & Domain Scoring Matrix Foundation",
+  "summary": "Build the foundational @craft/divine-corpus package with a curated 4-scripture dataset (Al-Qur'an primary criterion + Taurat, Zabur, Injil complementary), 8-node Divine-Enterprise Ontology graph, 8x5 Domain Scoring Matrix, mandatory Rule 06 gate enforcement, and live UI Scoring Console.",
+  "owner": "Divine Architecture & Enterprise Governance",
+  "status": "completed",
+  "targetRelease": "v0.9.5",
+  "createdAt": "2026-12-17T23:20:00Z",
+  "updatedAt": "2026-12-17T23:35:00Z",
+  "adrRefs": ["ADR-0005", "ADR-0006"],
+  "taskIds": ["TASK-2026-012", "TASK-2026-013", "TASK-2026-014"],
+  "acceptanceCriteria": [
+    "packages/divine-corpus ships 24 structured corpus entries (12 Al-Qur'an primary + 4 Taurat + 4 Zabur + 4 Injil complementary) and 8 ontology nodes",
+    "All Plans and Tasks carry verified corpusRef bindings and deterministic scoringMatrix >= 75/100 enforced by Local and CI Gates",
+    "Rule 06 and corpus-grounded-scoring skill are codified in AGENTS.md and governance/policy.json with BR-006 isolation",
+    "apps/ops exposes a live Corpus Matrix Console backed by /api/v1/corpus/* endpoints"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "ethics",
+    "corpusIds": ["QUR-005-048", "QUR-083-001", "QUR-017-036", "TAU-LEV-19-35", "ZAB-PSA-119-105", "INJ-LUK-16-10"],
+    "ontologyIds": ["ONT-MIZAN", "ONT-TABAYYUN", "ONT-AMANAH", "ONT-IHSAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.8,
+      "weightedScore": 97.3,
+      "grade": "S"
+    },
+    "rationale": "Establishes Al-Qur'an as Al-Muhaymin primary criterion harmonized with Taurat, Zabur, and Injil into an executable 8x5 enterprise scoring foundation."
+  }
+}

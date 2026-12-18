@@ -1,0 +1,42 @@
+name: Autonomous Docs Index & Governance Audit
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - '.agents/**'
+      - 'AGENTS.md'
+      - 'governance/**'
+      - 'schemas/**'
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs-and-governance:
+    name: Verify Docs Index Freshness & Plan-Task Governance
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Verify Docs Index SHA-256 freshness
+        run: npm run docs:index:check
+
+      - name: Enforce Governance Policy & Plan-Task Integrity
+        run: npm run govern:check

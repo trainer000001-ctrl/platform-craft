@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-025",
+  "planId": "PLAN-2026-008",
+  "title": "Surface Docs & ADR Schema Compliance Audit in Governance Console & Verify End-to-End",
+  "description": "Add the Docs & ADR Schema Compliance panel and filter controls to GovernanceView.tsx in apps/ops, update test suites with negative schema audit fixtures, and verify all unit tests, Local/CI gates, production build, and live Playwright browser flows.",
+  "addonScope": "apps/ops",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T02:02:30Z",
+  "updatedAt": "2026-12-18T02:45:00Z",
+  "startedAt": "2026-12-18T02:40:30Z",
+  "completedAt": "2026-12-18T02:45:00Z",
+  "dependsOn": ["TASK-2026-024"],
+  "deliverables": [
+    "apps/ops/src/components/GovernanceView.tsx",
+    "tools/lib/governanceEngine.test.ts",
+    "tools/lib/gateRunner.ts",
+    "docs/index.json",
+    "docs/INDEX.md"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T02:45:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-002-282", "QUR-067-003", "QUR-016-090"],
+    "ontologyIds": ["ONT-KITABAH", "ONT-ITQAN", "ONT-IHSAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.8,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.9,
+      "weightedScore": 96.7,
+      "grade": "S"
+    },
+    "rationale": "Surfaces machine-verified Docs/ADR schema audit posture directly in the Operations Console and validates full-stack integrity end-to-end."
+  }
+}

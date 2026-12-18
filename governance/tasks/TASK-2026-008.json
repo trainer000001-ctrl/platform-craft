@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-008",
+  "planId": "PLAN-2026-003",
+  "title": "Add AIOS Kernel Quotas, MCP Tool Registry & PostgreSQL Migration Profile",
+  "description": "Introduce kernel-level agent execution quotas, declarative MCP connector scopes, deterministic trace replay, and versioned PostgreSQL MikroORM migrations.",
+  "addonScope": "packages/addon-intelligence",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "backlog",
+  "createdAt": "2026-12-17T23:08:00Z",
+  "updatedAt": "2026-12-17T23:08:00Z",
+  "startedAt": null,
+  "completedAt": null,
+  "dependsOn": ["TASK-2026-006"],
+  "deliverables": [
+    "apps/api/src/mikro-orm.config.ts",
+    "packages/addon-intelligence/src/index.ts",
+    "docs/adr/0007-aios-quotas-and-mcp-registry.md"
+  ],
+  "gateEvidence": [],
+  "corpusRef": {
+    "domain": "intelligence",
+    "corpusIds": ["QUR-017-036", "QUR-028-026", "ZAB-PSA-119-105"],
+    "ontologyIds": ["ONT-TABAYYUN", "ONT-AMANAH", "ONT-ITQAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.4,
+      "amanahSecurity": 4.3,
+      "kitabahAuditability": 4.6,
+      "mizanPrecision": 4.5,
+      "ihsanImpact": 4.3,
+      "weightedScore": 88.5,
+      "grade": "A"
+    },
+    "rationale": "AIOS kernel quotas and scoped MCP connectors bind autonomous agents to verified capability and accountable bounds."
+  }
+}

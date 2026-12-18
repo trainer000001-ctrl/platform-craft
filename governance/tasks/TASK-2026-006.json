@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-006",
+  "planId": "PLAN-2026-003",
+  "title": "Build Hash-Chained Kitabah Audit Ledger & Full Metadata CRUD (PATCH/DELETE)",
+  "description": "Add append-only SHA-256 hash-chained AuditReceipt records for every mutation alongside metadata-validated PATCH and soft-DELETE endpoints.",
+  "addonScope": "apps/api",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "ready",
+  "createdAt": "2026-12-17T23:08:00Z",
+  "updatedAt": "2026-12-17T23:08:00Z",
+  "startedAt": null,
+  "completedAt": null,
+  "dependsOn": ["TASK-2026-005"],
+  "deliverables": [
+    "packages/addon-base/src/auditLedger.ts",
+    "apps/api/src/kernel/AddonKernel.ts",
+    "apps/api/src/router.ts"
+  ],
+  "gateEvidence": [],
+  "corpusRef": {
+    "domain": "finance",
+    "corpusIds": ["QUR-002-282", "QUR-083-001", "TAU-LEV-19-35", "ZAB-PSA-015-02"],
+    "ontologyIds": ["ONT-KITABAH", "ONT-MIZAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.6,
+      "amanahSecurity": 4.5,
+      "kitabahAuditability": 4.7,
+      "mizanPrecision": 4.5,
+      "ihsanImpact": 4.6,
+      "weightedScore": 91.6,
+      "grade": "A"
+    },
+    "rationale": "Hash-chained Kitabah audit receipts and exact financial CRUD preserve immutable contractual integrity and honest scales."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-007",
+  "planId": "PLAN-2026-003",
+  "title": "Add Shura & Tabayyun Human-in-the-Loop Approval Queue Addon",
+  "description": "Create packages/addon-governance to intercept high-stakes invoice settlements, deployments, and system resets into a verified human approval workflow before execution.",
+  "addonScope": "packages/addon-governance",
+  "ownerAgent": "Executive Assistant",
+  "priority": "P1",
+  "status": "backlog",
+  "createdAt": "2026-12-17T23:08:00Z",
+  "updatedAt": "2026-12-17T23:08:00Z",
+  "startedAt": null,
+  "completedAt": null,
+  "dependsOn": ["TASK-2026-006"],
+  "deliverables": [
+    "packages/addon-governance/package.json",
+    "packages/addon-governance/src/index.ts"
+  ],
+  "gateEvidence": [],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-042-038", "QUR-049-006", "TAU-DEU-19-15"],
+    "ontologyIds": ["ONT-SHURA", "ONT-TABAYYUN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.5,
+      "amanahSecurity": 4.4,
+      "kitabahAuditability": 4.5,
+      "mizanPrecision": 4.6,
+      "ihsanImpact": 4.5,
+      "weightedScore": 90.0,
+      "grade": "A"
+    },
+    "rationale": "Shura approval queue requires human consultation and multi-witness verification before irreversible mutations."
+  }
+}

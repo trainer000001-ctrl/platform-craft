@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-009",
+  "title": "Unified Client SDK, Pure ORM Relational Engine, Hardened Sessions & Odoo-Parity UX Upgrades",
+  "summary": "Implement a unified frontend client SDK (@craft/sdk) as the single authenticated gate, eliminate raw SQL and migrations with 100% pure ORM pushdown and ir.attachment drive, harden session persistence via partitioned HttpOnly cookies and CSRF guards, and deliver Odoo-parity table sorting, custom filter builder, and relational smart buttons.",
+  "owner": "Enterprise Architecture & Governance Board",
+  "status": "completed",
+  "targetRelease": "v2.2.0",
+  "createdAt": "2026-12-18T03:00:00Z",
+  "updatedAt": "2026-12-18T04:30:00Z",
+  "adrRefs": ["ADR-0010"],
+  "taskIds": [
+    "TASK-2026-026",
+    "TASK-2026-027",
+    "TASK-2026-028",
+    "TASK-2026-029",
+    "TASK-2026-030",
+    "TASK-2026-031"
+  ],
+  "acceptanceCriteria": [
+    "Unified Client SDK (@craft/sdk) acts as the sole authenticated network gate for apps/ops and packages/ui, protected by BR-008 and BR-009 boundaries",
+    "Zero SQL scripts or manual SQL migrations; all queries, filtering, and attachments execute strictly through @craft/orm-engine and MikroORM Criteria",
+    "Login session persists across browser page reloads via Partitioned HttpOnly cookies and Origin/X-Craft-Client CSRF protection",
+    "Table column headers support interactive asc/desc sorting pushed to ORM webSearchRead with custom filter popover builder",
+    "Form views render live relational Smart Buttons with count aggregates and dedicated attachment upload/download panel",
+    "Independent production server bundler compiles server.ts to dist/server.mjs with 100% pass rate on Local Gate and CI Gate"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-002-282", "QUR-004-058", "QUR-016-090", "QUR-067-003", "TAU-EXO-18-21", "INJ-LUK-14-28"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH", "ONT-AMANAH", "ONT-MIZAN", "ONT-TABAYYUN"],
+    "scoringMatrix": {
+      "corpusAlignment": 5.0,
+      "amanahSecurity": 5.0,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.9,
+      "weightedScore": 99.3,
+      "grade": "S"
+    },
+    "rationale": "Enforces complete architectural integrity through a single typed SDK gate (Itqan & Amanah), immutable ORM criteria without raw SQL injection risks (Mizan), and full relational auditability (Kitabah)."
+  }
+}

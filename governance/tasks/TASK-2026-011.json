@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-011",
+  "planId": "PLAN-2026-004",
+  "title": "Build Non-Invasive Legacy ERP Overlay Addon (packages/addon-bridge)",
+  "description": "Implement read/propose MCP connectors bridging external SMB ERPs (QuickBooks, Odoo, SAP B1, SQL) into CRAFT Command Center with Shura human approval gates.",
+  "addonScope": "packages/addon-bridge",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P1",
+  "status": "backlog",
+  "createdAt": "2026-12-17T23:14:00Z",
+  "updatedAt": "2026-12-17T23:14:30Z",
+  "startedAt": null,
+  "completedAt": null,
+  "dependsOn": ["TASK-2026-007", "TASK-2026-010"],
+  "deliverables": [
+    "packages/addon-bridge/package.json",
+    "packages/addon-bridge/src/index.ts"
+  ],
+  "gateEvidence": [],
+  "corpusRef": {
+    "domain": "relationships",
+    "corpusIds": ["QUR-002-275", "QUR-042-038", "ZAB-PSA-072-02", "INJ-MAT-25-21"],
+    "ontologyIds": ["ONT-IHSAN", "ONT-SHURA", "ONT-AMANAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.3,
+      "amanahSecurity": 4.2,
+      "kitabahAuditability": 4.4,
+      "mizanPrecision": 4.3,
+      "ihsanImpact": 4.6,
+      "weightedScore": 86.9,
+      "grade": "A"
+    },
+    "rationale": "Legacy ERP overlay empowers mid-market partners safely without vendor lock-in while gating write-backs through Shura."
+  }
+}

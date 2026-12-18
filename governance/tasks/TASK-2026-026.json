@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-026",
+  "planId": "PLAN-2026-009",
+  "title": "Build Dedicated @craft/sdk Package & Refactor Frontend apiClient",
+  "description": "Construct packages/sdk with CraftClientSdk class exposing auth, orm, admin, attachments, chatter, agents, corpus, audit, workspaces, and system sub-clients; establish BR-008 boundary policy; and refactor apps/ops/src/lib/apiClient.ts to delegate completely through the SDK.",
+  "addonScope": "packages/sdk",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T03:05:00Z",
+  "updatedAt": "2026-12-18T04:30:00Z",
+  "startedAt": "2026-12-18T03:05:30Z",
+  "completedAt": "2026-12-18T04:30:00Z",
+  "dependsOn": [],
+  "deliverables": [
+    "packages/sdk/package.json",
+    "packages/sdk/src/CraftClientSdk.ts",
+    "packages/sdk/src/types.ts",
+    "packages/sdk/src/index.ts",
+    "packages/sdk/src/sdk.test.ts",
+    "apps/ops/src/lib/apiClient.ts",
+    "governance/policy.json"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T04:30:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-002-282", "QUR-004-058"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-AMANAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 5.0,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.8,
+      "weightedScore": 98.2,
+      "grade": "S"
+    },
+    "rationale": "Creates a unified, strongly-typed frontend client gateway ensuring all outbound RPCs carry company tenancy, authentication, and CSRF protection."
+  }
+}

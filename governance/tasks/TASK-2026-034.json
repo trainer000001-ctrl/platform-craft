@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-034",
+  "planId": "PLAN-2026-010",
+  "title": "Phase UI-02: Workbench Metadata Engine Virtualization, Keyboard Kanban DnD & Dynamic Form Expressions",
+  "description": "Integrate @tanstack/react-virtual (useFlushSync: false) into refactored MetadataModelView sub-modules, push custom filter builder domains to server webSearchRead, upgrade Kanban drag-and-drop to React Aria keyboard-accessible DnD, evaluate readonlyExpr/invisibleExpr/requiredExpr in MetadataFormView, remove hardcoded due-date and subtotal assumptions, and add compact/comfortable density toggle.",
+  "addonScope": "packages/ui",
+  "ownerAgent": "Frontend Architecture Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T04:45:00Z",
+  "updatedAt": "2026-12-18T07:02:00Z",
+  "startedAt": "2026-12-18T06:39:00Z",
+  "completedAt": "2026-12-18T07:02:00Z",
+  "dependsOn": ["TASK-2026-033"],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T07:01:44Z"
+    }
+  ],
+  "deliverables": [
+    "packages/ui/src/metadata/MetadataModelView.tsx",
+    "packages/ui/src/metadata/MetadataVirtualTable.tsx",
+    "packages/ui/src/metadata/MetadataKanbanBoard.tsx",
+    "packages/ui/src/metadata/MetadataFormView.tsx",
+    "packages/ui/src/metadata/ChatterAuditPanel.tsx"
+  ],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": [
+      "QUR-002-282",
+      "QUR-083-001",
+      "QUR-067-003",
+      "TAU-LEV-19-35"
+    ],
+    "ontologyIds": [
+      "ONT-KITABAH",
+      "ONT-MIZAN",
+      "ONT-ITQAN"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.9,
+      "weightedScore": 97.1,
+      "grade": "S"
+    },
+    "rationale": "Preserves Odoo-parity transactional precision (Mizan & Kitabah) while eliminating table DOM bottlenecks and mouse-only Kanban accessibility barriers (Itqan)."
+  }
+}

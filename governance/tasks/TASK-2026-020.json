@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-020",
+  "planId": "PLAN-2026-007",
+  "title": "AI Agent Proposed ORM Actions & Corpus Gate Execution Endpoint",
+  "description": "Upgrade geminiAgentRunner and AddonKernel to propose structured ORM mutations pre-evaluated against the Divine Corpus Gate and execute approved proposals through POST /api/v1/agents/:id/apply-action and AgentInspectorDrawer.",
+  "addonScope": "apps/api",
+  "ownerAgent": "Governance Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T01:30:20Z",
+  "updatedAt": "2026-12-18T01:52:00Z",
+  "startedAt": "2026-12-18T01:40:10Z",
+  "completedAt": "2026-12-18T01:47:00Z",
+  "dependsOn": ["TASK-2026-019"],
+  "deliverables": [
+    "apps/api/src/services/geminiAgentRunner.ts",
+    "apps/api/src/kernel/AddonKernel.ts",
+    "apps/api/src/router.ts",
+    "apps/ops/src/components/OpsModals.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T01:52:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-004-058", "QUR-042-038", "QUR-016-090"],
+    "ontologyIds": ["ONT-AMANAH", "ONT-SHURA", "ONT-KITABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.9,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.7,
+      "ihsanImpact": 4.8,
+      "weightedScore": 96.9,
+      "grade": "S"
+    },
+    "rationale": "Requires human-in-the-loop Shura approval plus server-enforced RBAC and Corpus Gate verification before mutating operational records."
+  }
+}

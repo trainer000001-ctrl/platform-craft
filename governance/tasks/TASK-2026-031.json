@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-031",
+  "planId": "PLAN-2026-009",
+  "title": "Build Production Server Bundler, Author ADR-0010 & Verify Local and CI Gates",
+  "description": "Construct tools/build-server.ts using esbuild to bundle server.ts into dist/server.mjs alongside Vite production build, author ADR-0010, update docs index and gate test lists, and pass 100% of checks across gate:local, gate:ci, and Playwright verification.",
+  "addonScope": "tools",
+  "ownerAgent": "Governance Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T03:30:00Z",
+  "updatedAt": "2026-12-18T04:30:00Z",
+  "startedAt": "2026-12-18T03:30:30Z",
+  "completedAt": "2026-12-18T04:30:00Z",
+  "dependsOn": ["TASK-2026-030"],
+  "deliverables": [
+    "tools/build-server.ts",
+    "package.json",
+    "tools/lib/gateRunner.ts",
+    "docs/adr/ADR-0010-unified-client-sdk-pure-orm-and-hardened-sessions.md",
+    "governance/plans/PLAN-2026-009.json",
+    "docs/index.json",
+    "docs/INDEX.md"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T04:30:00Z"
+    },
+    {
+      "gate": "ci",
+      "passed": true,
+      "verifiedAt": "2026-12-18T04:30:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-002-282", "QUR-067-003", "QUR-059-018", "TAU-DEU-19-15"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH", "ONT-TABAYYUN", "ONT-MUHASABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 5.0,
+      "amanahSecurity": 5.0,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 5.0,
+      "ihsanImpact": 4.9,
+      "weightedScore": 99.7,
+      "grade": "S"
+    },
+    "rationale": "Automates self-contained standalone server delivery paired with rigorous gate validation and documentation indexing."
+  }
+}

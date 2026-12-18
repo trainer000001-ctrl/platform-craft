@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-006",
+  "title": "Odoo-Parity Architecture Evolution — ORM Engine, Addon Inheritance, ir.* Meta-Models, Field-Level Audit Trail & Full Metadata Views",
+  "summary": "Evolve CRAFT Company OS from v1.0.0 to v2.0.0 with full Odoo architectural parity across ORM recordsets, _inherit/_inherits addon merging, persisted ir.* meta-models, relational fields, field-level tracking diffs + Chatter, multi-company RBAC, and unified Web RPC metadata views (locked in ADR-0007).",
+  "owner": "Enterprise Kernel & ORM Architecture",
+  "status": "completed",
+  "targetRelease": "v2.0.0",
+  "createdAt": "2026-12-18T00:50:00Z",
+  "updatedAt": "2026-12-18T01:22:00Z",
+  "adrRefs": ["ADR-0002", "ADR-0003", "ADR-0006", "ADR-0007"],
+  "taskIds": ["TASK-2026-015", "TASK-2026-016", "TASK-2026-017", "TASK-2026-018"],
+  "acceptanceCriteria": [
+    "ADR-0007 and docs/odoo-architecture-parity-audit.md lock the 5-layer Odoo-parity specification and 10-pillar cross-check against github.com/odoo/odoo",
+    "ORM engine supports CraftModel/AbstractModel/TransientModel, _inherit/_inherits registry merging, CraftEnv, magic columns, full CRUD (write/unlink/archive), and Polish-notation Domain AST queries",
+    "Persisted ir.* meta-models (ir.model, ir.model.fields, ir.model.data, ir.sequence, ir.cron, ir.module.module) and relational fields (many2one, one2many, many2many) operate over MikroORM v7",
+    "Field-level tracking diffs (oldValue -> newValue), craft.thread Chatter, and multi-company RBAC (ir.model.access + ir.rule) integrate natively with Kitabah craft_decision_audit and full Form/Kanban/Search/Pivot views"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-002-282", "QUR-004-058", "QUR-067-003", "QUR-059-018", "TAU-EXO-18-21", "INJ-LUK-14-28"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH", "ONT-AMANAH", "ONT-MUHASABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.9,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.8,
+      "weightedScore": 97.6,
+      "grade": "S"
+    },
+    "rationale": "Anchors CRAFT's Odoo-parity ERP kernel in Al-Qur'an Kitabah (immutable field-level ledger), Amanah (multi-company RBAC), Itqan (composable typed architecture), and Muhasabah (deep gap audit before construction)."
+  }
+}

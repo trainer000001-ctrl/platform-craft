@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-009",
+  "planId": "PLAN-2026-004",
+  "title": "Institutionalize Rule 05 (6-Source Strategic Intelligence) & Policy Gate Enforcement",
+  "description": "Embed the 8-stage evaluation, inventory, audit, 6-source research (GitHub Trending, Al-Qur'an, Worldwide News, Research Papers, Competitors, New Opportunities), deep insight, and planning cycle into AGENTS.md, .agents rules/skills, and governance/policy.json.",
+  "addonScope": "governance",
+  "ownerAgent": "Executive Assistant",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T23:14:00Z",
+  "updatedAt": "2026-12-17T23:14:30Z",
+  "startedAt": "2026-12-17T23:14:00Z",
+  "completedAt": "2026-12-17T23:14:25Z",
+  "dependsOn": ["TASK-2026-004"],
+  "deliverables": [
+    ".agents/rules/05-strategic-intelligence-and-planning.md",
+    ".agents/skills/strategic-audit-and-planning/SKILL.md",
+    "docs/competitive-and-opportunity-radar.md",
+    "governance/policy.json"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T23:14:28Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "strategy",
+    "corpusIds": ["QUR-059-018", "QUR-049-006", "ZAB-PSA-090-12"],
+    "ontologyIds": ["ONT-MUHASABAH", "ONT-TABAYYUN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.7,
+      "amanahSecurity": 4.6,
+      "kitabahAuditability": 4.8,
+      "mizanPrecision": 4.7,
+      "ihsanImpact": 4.6,
+      "weightedScore": 93.7,
+      "grade": "S"
+    },
+    "rationale": "Institutionalizing 6-source strategic research and competitive evaluation codifies Muhasabah foresight into permanent rules."
+  }
+}

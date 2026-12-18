@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-012",
+  "planId": "PLAN-2026-005",
+  "title": "Build @craft/divine-corpus Package, 4-Scripture Dataset & 8-Node Ontology Graph",
+  "description": "Implement pure TypeScript corpus package containing 12 primary Al-Qur'an entries, 12 complementary Taurat/Zabur/Injil entries, 8 ontological nodes, 8x5 scoring engine, and deterministic unit tests.",
+  "addonScope": "packages/divine-corpus",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T23:20:00Z",
+  "updatedAt": "2026-12-17T23:30:00Z",
+  "startedAt": "2026-12-17T23:21:00Z",
+  "completedAt": "2026-12-17T23:29:00Z",
+  "dependsOn": ["TASK-2026-009"],
+  "deliverables": [
+    "packages/divine-corpus/src/datasets/quran.ts",
+    "packages/divine-corpus/src/datasets/complementaryScriptures.ts",
+    "packages/divine-corpus/src/ontology.ts",
+    "packages/divine-corpus/src/scoringEngine.ts",
+    "packages/divine-corpus/src/corpusEngine.test.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T23:29:30Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "ethics",
+    "corpusIds": ["QUR-005-048", "QUR-083-001", "TAU-LEV-19-35", "ZAB-PSA-119-105", "INJ-MAT-07-12"],
+    "ontologyIds": ["ONT-MIZAN", "ONT-TABAYYUN", "ONT-IHSAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.9,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 4.8,
+      "weightedScore": 97.3,
+      "grade": "S"
+    },
+    "rationale": "Encodes verified 4-scripture references and deterministic weighted scoring math with zero external framework coupling."
+  }
+}

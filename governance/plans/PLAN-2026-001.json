@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-001",
+  "title": "Monorepo Workspace & Odoo-Style Addon Kernel Foundation",
+  "summary": "Separate apps/api and apps/ops, centralize contracts/design-tokens/UI, and run 7 Odoo-style MikroORM v7 addons with metadata-driven screens.",
+  "owner": "Core Platform Guild",
+  "status": "completed",
+  "targetRelease": "v0.8.0",
+  "createdAt": "2026-12-17T19:00:00Z",
+  "updatedAt": "2026-12-17T22:40:00Z",
+  "adrRefs": ["ADR-0001", "ADR-0002", "ADR-0003", "ADR-0004"],
+  "taskIds": ["TASK-2026-001", "TASK-2026-002"],
+  "acceptanceCriteria": [
+    "apps/api and apps/ops run cleanly via shared @craft/* workspace aliases",
+    "All 7 Odoo-style addons boot topologically with MikroORM v7 SQLite persistence",
+    "All operational modules render List, Kanban, Create Form, and Schema views from ModelMetadata"
+  ],
+  "requiredGates": ["local", "ci", "docs"],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-067-003", "QUR-002-282", "INJ-LUK-14-28"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-KITABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.6,
+      "amanahSecurity": 4.4,
+      "kitabahAuditability": 4.7,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.5,
+      "weightedScore": 92.1,
+      "grade": "S"
+    },
+    "rationale": "Modular monorepo boundaries and MikroORM v7 addon kernel realize Itqan structural coherence and Kitabah schema discipline."
+  }
+}

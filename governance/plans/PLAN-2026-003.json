@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-003",
+  "title": "Production Hardening: Amanah RBAC, Kitabah Audit Chain, Shura Approvals & AIOS Runtime",
+  "summary": "Transition CRAFT Company OS from verified enterprise foundation to production-ready multi-tenant Agent OS aligned with EU AI Act/NIST AI RMF, AIOS research, and Quranic governance ethics.",
+  "owner": "Platform Architecture & Security",
+  "status": "approved",
+  "targetRelease": "v1.0.0",
+  "createdAt": "2026-12-17T23:08:00Z",
+  "updatedAt": "2026-12-17T23:08:00Z",
+  "adrRefs": ["ADR-0002", "ADR-0005"],
+  "taskIds": ["TASK-2026-005", "TASK-2026-006", "TASK-2026-007", "TASK-2026-008"],
+  "acceptanceCriteria": [
+    "All protected API mutations enforce verified identity, RBAC permissions, and tenant row isolation",
+    "Every state mutation appends a SHA-256 hash-chained Kitabah audit receipt verified by CI Gate",
+    "High-impact financial, deployment, and system actions pause in a Shura human approval queue",
+    "Agent runtime enforces AIOS-style quotas, MCP tool allowlists, and supports PostgreSQL migrations"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-004-058", "QUR-042-038", "QUR-002-282", "TAU-EXO-18-21"],
+    "ontologyIds": ["ONT-AMANAH", "ONT-SHURA", "ONT-KITABAH"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.7,
+      "amanahSecurity": 4.8,
+      "kitabahAuditability": 4.6,
+      "mizanPrecision": 4.5,
+      "ihsanImpact": 4.6,
+      "weightedScore": 92.9,
+      "grade": "S"
+    },
+    "rationale": "Production hardening directly implements Amanah RBAC, Kitabah hash-chained ledgers, and Shura human-in-the-loop approvals."
+  }
+}

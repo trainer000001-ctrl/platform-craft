@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/plan.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "PLAN-2026-002",
+  "title": "Enterprise Tooling, Governance Rules, Autonomous CI/CD & Quality Gates",
+  "summary": "Elevate monorepo with AGENTS.md rulebooks & skills, SHA-256 docs indexing, Plan-Task bidirectional JSON schemas with UTC timestamps, Local Gate, CI Gate, and autonomous GitHub Actions workflows.",
+  "owner": "Platform Governance & DevEx",
+  "status": "completed",
+  "targetRelease": "v0.9.0",
+  "createdAt": "2026-12-17T22:45:00Z",
+  "updatedAt": "2026-12-17T22:59:30Z",
+  "adrRefs": ["ADR-0005"],
+  "taskIds": ["TASK-2026-003", "TASK-2026-004"],
+  "acceptanceCriteria": [
+    "npm run docs:index generates deterministic docs/index.json and docs/INDEX.md with zero drift",
+    "npm run govern:check enforces monorepo import boundaries and Plan-Task timestamp integrity",
+    "npm run gate:local and npm run gate:ci pass with timestamped JSON reports",
+    "Enterprise Governance Console in apps/ops displays live gates, Plan-Task links, Docs Index, and Agent Rules"
+  ],
+  "requiredGates": ["local", "ci", "security", "docs"],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-004-058", "QUR-002-282", "TAU-DEU-16-19"],
+    "ontologyIds": ["ONT-AMANAH", "ONT-KITABAH", "ONT-ITQAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.7,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.6,
+      "ihsanImpact": 4.5,
+      "weightedScore": 94.3,
+      "grade": "S"
+    },
+    "rationale": "Enterprise governance gates, SHA-256 docs index, and monotonic Plan-Task UTC schemas operationalize Amanah, Kitabah, and impartial justice."
+  }
+}

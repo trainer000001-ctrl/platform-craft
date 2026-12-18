@@ -1,0 +1,225 @@
+:root {
+  /* Semantic Surface Tokens (Tailwind v4 / Living Workspace OS) */
+  --craft-surface-canvas: #07090e;
+  --craft-surface-base: #0c0f17;
+  --craft-surface-elevated: #121723;
+  --craft-surface-interactive: #192030;
+  --craft-surface-overlay: rgba(10, 13, 20, 0.92);
+
+  /* Legacy Alias Tokens (backward compatible) */
+  --craft-bg-void: var(--craft-surface-canvas);
+  --craft-bg-obsidian: #0b0d14;
+  --craft-bg-panel: var(--craft-surface-base);
+  --craft-bg-elevated: var(--craft-surface-elevated);
+
+  /* Semantic Border Tokens */
+  --craft-border-subtle: rgba(148, 163, 184, 0.14);
+  --craft-border-default: rgba(148, 163, 184, 0.24);
+  --craft-border-hairline: rgba(148, 163, 184, 0.18);
+  --craft-border-strong: rgba(226, 232, 240, 0.36);
+
+  /* WCAG 2.2 AA Verified Text Tokens */
+  --craft-text-primary: #f4f7fb;
+  --craft-text-secondary: #a9b4c7;
+  --craft-text-muted: #8492a8;
+  --craft-text-inverse: #07090e;
+
+  /* Semantic Signal Accent Tokens */
+  --craft-accent-primary: #d4ff00;
+  --craft-accent-primary-hover: #e2ff4d;
+  --craft-accent-telemetry: #22d3ee;
+  --craft-accent-positive: #34d399;
+  --craft-accent-warning: #f59e0b;
+  --craft-accent-critical: #ff2e7e;
+  --craft-accent-violet: #a78bfa;
+
+  /* Focus & Selection Tokens */
+  --craft-focus-ring: rgba(34, 211, 238, 0.85);
+  --craft-focus-ring-offset: #07090e;
+  --craft-selection-bg: rgba(212, 255, 0, 0.22);
+  --craft-selection-text: #f4f7fb;
+
+  /* Interaction State Ramp */
+  --craft-state-hover: rgba(25, 32, 48, 0.82);
+  --craft-state-active: rgba(34, 211, 238, 0.14);
+  --craft-state-selected: rgba(212, 255, 0, 0.12);
+  --craft-state-disabled-opacity: 0.45;
+  --craft-state-success-bg: rgba(52, 211, 153, 0.12);
+  --craft-state-warning-bg: rgba(245, 158, 11, 0.12);
+  --craft-state-error-bg: rgba(255, 46, 126, 0.14);
+  --craft-glow-primary: rgba(212, 255, 0, 0.55);
+  --craft-glow-warning: rgba(245, 158, 11, 0.55);
+  --craft-glow-telemetry: rgba(34, 211, 238, 0.45);
+
+  /* Data Visualization Palette */
+  --craft-chart-1: #d4ff00;
+  --craft-chart-2: #22d3ee;
+  --craft-chart-3: #34d399;
+  --craft-chart-4: #f59e0b;
+  --craft-chart-5: #a78bfa;
+  --craft-chart-6: #ff2e7e;
+
+  /* Legacy Accent Aliases */
+  --craft-accent-lime: var(--craft-accent-primary);
+  --craft-accent-cyan: var(--craft-accent-telemetry);
+  --craft-accent-magenta: var(--craft-accent-critical);
+  --craft-accent-amber: var(--craft-accent-warning);
+  --craft-accent-emerald: var(--craft-accent-positive);
+
+  /* Typography Tokens */
+  --craft-font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --craft-font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --craft-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --craft-text-display: 2.25rem;
+  --craft-text-h1: 1.5rem;
+  --craft-text-h2: 0.875rem;
+  --craft-text-body: 0.8125rem;
+  --craft-text-caption: 0.6875rem;
+  --craft-text-micro: 0.625rem;
+  --craft-leading-tight: 1.2;
+  --craft-leading-snug: 1.35;
+  --craft-leading-normal: 1.5;
+  --craft-weight-regular: 400;
+  --craft-weight-medium: 500;
+  --craft-weight-semibold: 600;
+  --craft-weight-bold: 700;
+
+  /* Geometry, Spacing, Elevation & Layering */
+  --craft-radius-sm: 4px;
+  --craft-radius-md: 6px;
+  --craft-radius-lg: 8px;
+  --craft-border-width-hairline: 1px;
+  --craft-border-width-focus: 2px;
+  --craft-shadow-surface: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --craft-shadow-overlay: 0 20px 50px rgba(0, 0, 0, 0.65);
+  --craft-space-1: 0.25rem;
+  --craft-space-2: 0.5rem;
+  --craft-space-3: 0.75rem;
+  --craft-space-4: 1rem;
+  --craft-space-5: 1.25rem;
+  --craft-space-6: 1.5rem;
+  --craft-space-8: 2rem;
+  --craft-z-base: 1;
+  --craft-z-sticky: 20;
+  --craft-z-rail: 30;
+  --craft-z-drawer: 40;
+  --craft-z-modal: 50;
+  --craft-z-popover: 60;
+
+  /* Density & Layout Metrics */
+  --craft-row-height: 44px;
+  --craft-cell-py: 0.625rem;
+  --craft-cell-px: 0.75rem;
+  --craft-rail-collapsed: 64px;
+  --craft-rail-expanded: 216px;
+  --craft-topbar-height: 48px;
+  --craft-inspector-width: 380px;
+  --craft-inspector-expanded: 520px;
+
+  /* Motion Tokens */
+  --craft-ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --craft-duration-fast: 150ms;
+  --craft-duration-normal: 220ms;
+}
+
+[data-density="compact"] {
+  --craft-row-height: 36px;
+  --craft-cell-py: 0.375rem;
+  --craft-cell-px: 0.625rem;
+}
+
+[data-theme="high-contrast"] {
+  --craft-surface-canvas: #030407;
+  --craft-surface-base: #080b12;
+  --craft-surface-elevated: #0f1420;
+  --craft-surface-interactive: #1c2436;
+  --craft-border-subtle: rgba(226, 232, 240, 0.28);
+  --craft-border-default: rgba(226, 232, 240, 0.45);
+  --craft-border-strong: rgba(248, 250, 252, 0.68);
+  --craft-text-primary: #ffffff;
+  --craft-text-secondary: #dbe4f2;
+  --craft-text-muted: #b0bdd1;
+  --craft-focus-ring: #22d3ee;
+  --craft-selection-bg: rgba(212, 255, 0, 0.34);
+  --craft-selection-text: #ffffff;
+}
+
+.chamfer-panel {
+  clip-path: polygon(
+    12px 0%,
+    calc(100% - 12px) 0%,
+    100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    12px 100%,
+    0% calc(100% - 12px),
+    0% 12px
+  );
+}
+
+.chamfer-card {
+  clip-path: polygon(
+    10px 0%,
+    calc(100% - 10px) 0%,
+    100% 10px,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    10px 100%,
+    0% calc(100% - 10px),
+    0% 10px
+  );
+}
+
+.chamfer-sm {
+  clip-path: polygon(
+    7px 0%,
+    calc(100% - 7px) 0%,
+    100% 7px,
+    100% calc(100% - 7px),
+    calc(100% - 7px) 100%,
+    7px 100%,
+    0% calc(100% - 7px),
+    0% 7px
+  );
+}
+
+.chamfer-top-cap {
+  clip-path: polygon(18% 0%, 82% 0%, 100% 100%, 0% 100%);
+}
+
+.hazard-stripes-magenta {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    var(--craft-accent-critical) 0px,
+    var(--craft-accent-critical) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+}
+
+.hazard-stripes-amber {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    var(--craft-accent-warning) 0px,
+    var(--craft-accent-warning) 10px,
+    #11131a 10px,
+    #11131a 20px
+  );
+}
+
+.hazard-stripes-lime {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    var(--craft-accent-primary) 0px,
+    var(--craft-accent-primary) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
+
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}

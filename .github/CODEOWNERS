@@ -1,0 +1,16 @@
+# Enterprise Monorepo Ownership Matrix
+*                       @platform-architecture
+/AGENTS.md              @platform-governance @platform-architecture
+/.agents/               @platform-governance
+/governance/            @platform-governance
+/schemas/               @platform-architecture
+/.github/               @platform-devex
+/tools/                 @platform-devex
+/apps/api/              @backend-kernel-guild
+/apps/ops/              @frontend-ops-guild
+/packages/contract/     @platform-architecture
+/packages/design-tokens/ @design-systems-guild
+/packages/ui/           @design-systems-guild
+/packages/addon-base/   @backend-kernel-guild
+/packages/addon-*/      @domain-addon-owners
+/docs/adr/              @platform-architecture

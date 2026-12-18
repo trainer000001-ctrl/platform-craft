@@ -1,0 +1,73 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@craft/contract": [
+        "./packages/contract/src/index.ts"
+      ],
+      "@craft/sdk": [
+        "./packages/sdk/src/index.ts"
+      ],
+      "@craft/divine-corpus": [
+        "./packages/divine-corpus/src/index.ts"
+      ],
+      "@craft/design-tokens": [
+        "./packages/design-tokens/src/index.ts"
+      ],
+      "@craft/ui": [
+        "./packages/ui/src/index.ts"
+      ],
+      "@craft/canvas": [
+        "./packages/canvas/src/index.ts"
+      ],
+      "@craft/orm-engine": [
+        "./packages/orm-engine/src/index.ts"
+      ],
+      "@craft/addon-base": [
+        "./packages/addon-base/src/index.ts"
+      ],
+      "@craft/addon-organization": [
+        "./packages/addon-organization/src/index.ts"
+      ],
+      "@craft/addon-finance": [
+        "./packages/addon-finance/src/index.ts"
+      ],
+      "@craft/addon-workflow": [
+        "./packages/addon-workflow/src/index.ts"
+      ],
+      "@craft/addon-intelligence": [
+        "./packages/addon-intelligence/src/index.ts"
+      ],
+      "@craft/addon-engineering": [
+        "./packages/addon-engineering/src/index.ts"
+      ],
+      "@craft/addon-operations": [
+        "./packages/addon-operations/src/index.ts"
+      ],
+      "@craft/api": [
+        "./apps/api/src/index.ts"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "exclude": ["dist"]
+}

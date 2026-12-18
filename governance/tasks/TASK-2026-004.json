@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-004",
+  "planId": "PLAN-2026-002",
+  "title": "Implement Local Gate, CI Gate, Autonomous GitHub Workflows & Ops Console",
+  "description": "Deliver executable Local/CI quality gate runners, pre-commit Git hooks, autonomous CI/CD workflows, and live Enterprise Governance Console in apps/ops.",
+  "addonScope": "apps/api",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T22:46:00Z",
+  "updatedAt": "2026-12-17T22:59:30Z",
+  "startedAt": "2026-12-17T22:49:00Z",
+  "completedAt": "2026-12-17T22:59:00Z",
+  "dependsOn": ["TASK-2026-003"],
+  "deliverables": [
+    "tools/gate-local.ts",
+    "tools/gate-ci.ts",
+    ".github/workflows/ci-gate.yml",
+    "apps/ops/src/components/EnterpriseGovernanceModal.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T22:59:10Z"
+    },
+    {
+      "gate": "ci",
+      "passed": true,
+      "verifiedAt": "2026-12-17T22:59:25Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "operations",
+    "corpusIds": ["QUR-067-003", "QUR-049-006", "TAU-DEU-19-15", "INJ-LUK-16-10"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-TABAYYUN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.6,
+      "amanahSecurity": 4.4,
+      "kitabahAuditability": 4.7,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.5,
+      "weightedScore": 92.1,
+      "grade": "S"
+    },
+    "rationale": "Automated Local and CI quality gates enforce multi-witness verification and zero-defect micro-stewardship."
+  }
+}

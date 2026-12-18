@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://craft-os.local/schemas/docs-index.schema.json",
+  "title": "CRAFT Enterprise Docs Index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "generatedAt", "totalDocs", "categories", "entries"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": "1.0.0" },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,3})?Z$"
+    },
+    "totalDocs": { "type": "integer", "minimum": 0 },
+    "categories": {
+      "type": "object",
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "path",
+          "title",
+          "category",
+          "summary",
+          "headings",
+          "wordCount",
+          "sha256",
+          "updatedAt"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "path": { "type": "string" },
+          "title": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": ["architecture", "adr", "agent-const", "agent-rule", "agent-skill", "guide"]
+          },
+          "summary": { "type": "string" },
+          "headings": { "type": "array", "items": { "type": "string" } },
+          "wordCount": { "type": "integer", "minimum": 0 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "updatedAt": { "type": "string" }
+        }
+      }
+    }
+  }
+}

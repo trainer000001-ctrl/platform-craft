@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-002",
+  "planId": "PLAN-2026-001",
+  "title": "Centralize Design Tokens, UI Primitives & Metadata-Driven Renderer",
+  "description": "Create @craft/design-tokens and @craft/ui with MetadataModelView and MetadataFormModal powering all apps/ops modules.",
+  "addonScope": "packages/ui",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-17T20:00:00Z",
+  "updatedAt": "2026-12-17T22:35:00Z",
+  "startedAt": "2026-12-17T21:45:00Z",
+  "completedAt": "2026-12-17T22:30:00Z",
+  "dependsOn": ["TASK-2026-001"],
+  "deliverables": [
+    "packages/design-tokens/src/tokens.css",
+    "packages/ui/src/metadata/MetadataModelView.tsx",
+    "apps/ops/src/App.tsx"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-17T22:34:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "relationships",
+    "corpusIds": ["QUR-016-090", "INJ-MAT-07-12"],
+    "ontologyIds": ["ONT-IHSAN", "ONT-ITQAN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.5,
+      "amanahSecurity": 4.2,
+      "kitabahAuditability": 4.5,
+      "mizanPrecision": 4.4,
+      "ihsanImpact": 4.7,
+      "weightedScore": 89.0,
+      "grade": "A"
+    },
+    "rationale": "Accessible centralized design tokens and metadata UI deliver dignified, consistent human-centered operations."
+  }
+}

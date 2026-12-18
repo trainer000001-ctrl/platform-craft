@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-035",
+  "planId": "PLAN-2026-010",
+  "title": "Phase UI-03: Lazy @craft/canvas Package (@xyflow/react + elkjs) with Four Live Spatial Lenses",
+  "description": "Create isolated packages/canvas workspace package governed by BR-009, code-split via React.lazy onto 03 — CANVAS with 0 KB impact on non-Canvas surfaces, and deliver four live data-backed graph lenses with elkjs layout and semantic zoom: Workflow DAG, Agent Topology, 8-Node Divine Ontology Graph, and Organization Hierarchy Map wired directly to ContextualInspectorDrawer.",
+  "addonScope": "packages/canvas",
+  "ownerAgent": "Frontend Architecture Agent",
+  "priority": "P1",
+  "status": "done",
+  "createdAt": "2026-12-18T04:45:00Z",
+  "updatedAt": "2026-12-18T07:11:00Z",
+  "startedAt": "2026-12-18T07:03:00Z",
+  "completedAt": "2026-12-18T07:11:00Z",
+  "dependsOn": ["TASK-2026-033"],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T07:10:37Z"
+    }
+  ],
+  "deliverables": [
+    "packages/canvas/package.json",
+    "packages/canvas/src/index.ts",
+    "packages/canvas/src/CraftCanvasViewport.tsx",
+    "packages/canvas/src/adapters/workflowDagAdapter.ts",
+    "packages/canvas/src/adapters/ontologyGraphAdapter.ts",
+    "governance/policy.json"
+  ],
+  "corpusRef": {
+    "domain": "intelligence",
+    "corpusIds": [
+      "QUR-042-038",
+      "QUR-067-003",
+      "QUR-005-048",
+      "INJ-LUK-14-28"
+    ],
+    "ontologyIds": [
+      "ONT-SHURA",
+      "ONT-ITQAN",
+      "ONT-IHSAN"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.7,
+      "kitabahAuditability": 4.8,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 5.0,
+      "weightedScore": 96.2,
+      "grade": "S"
+    },
+    "rationale": "Transforms flat workflow and ontology cards into verifiable interactive spatial graphs bound to live ORM and Divine Corpus data while isolating bundle footprint via BR-009."
+  }
+}

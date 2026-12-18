@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-033",
+  "planId": "PLAN-2026-010",
+  "title": "Phase UI-01 (Vertical Slice #1): Semantic Tokens, React Aria Primitives, Five-Surface Shell & Real Workspace Switching",
+  "description": "Upgrade @craft/design-tokens with Tailwind CSS 4 @theme semantic tokens, build React Aria + LazyMotion primitives and Five-Surface WorkspaceShell in @craft/ui, add URL route state and functional WorkspaceScopeSpec filtering across all three tenants, replace legacy TopBar/LeftSidebar/RightRail/CommandCenter duplication with unified 01 — COMMAND DECK and On-Demand Inspector Drawer, and add vitest + vitest-axe WCAG 2.2 AA tests.",
+  "addonScope": "packages/ui",
+  "ownerAgent": "Frontend Architecture Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T04:45:00Z",
+  "updatedAt": "2026-12-18T06:38:00Z",
+  "startedAt": "2026-12-18T06:08:00Z",
+  "completedAt": "2026-12-18T06:38:00Z",
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T06:37:11Z"
+    }
+  ],
+  "dependsOn": ["TASK-2026-032"],
+  "deliverables": [
+    "packages/design-tokens/src/tokens.css",
+    "packages/contract/src/types.ts",
+    "packages/addon-base/src/index.ts",
+    "packages/ui/src/primitives/AccessibleOverlays.tsx",
+    "packages/ui/src/primitives/CommandPalette.tsx",
+    "packages/ui/src/shell/WorkspaceShell.tsx",
+    "apps/ops/src/lib/workspaceRoute.ts",
+    "apps/ops/src/lib/workspaceScope.ts",
+    "apps/ops/src/surfaces/CommandDeckSurface.tsx",
+    "apps/ops/src/__tests__/workspaceShell.test.tsx"
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": [
+      "QUR-067-003",
+      "QUR-004-058",
+      "QUR-042-038",
+      "ZAB-PSA-119-105"
+    ],
+    "ontologyIds": [
+      "ONT-ITQAN",
+      "ONT-AMANAH",
+      "ONT-SHURA",
+      "ONT-IHSAN"
+    ],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.9,
+      "kitabahAuditability": 4.8,
+      "mizanPrecision": 4.9,
+      "ihsanImpact": 5.0,
+      "weightedScore": 97.4,
+      "grade": "S"
+    },
+    "rationale": "Fixes cosmetic workspace switching (Amanah), establishes WCAG 2.2 AA accessible shell primitives (Ihsan & Itqan), and preserves multi-company ir.rule isolation."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-022",
+  "planId": "PLAN-2026-008",
+  "title": "Build @craft/orm-engine with CraftModelRegistry, MRO Recordset & Auto-Compiled EntitySchema",
+  "description": "Create packages/orm-engine implementing Odoo-parity fields.* builders, defineModel/extendModel, two-phase CraftModelRegistry auto-compiling MikroORM EntitySchema and ModelMetadata, immutable CraftEnv, CraftRecordset with MRO super() call chains, Command API, Domain AST compiler, security engine, and BR-007 boundary protection.",
+  "addonScope": "packages/orm-engine",
+  "ownerAgent": "Architecture Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T02:01:00Z",
+  "updatedAt": "2026-12-18T02:20:00Z",
+  "startedAt": "2026-12-18T02:02:00Z",
+  "completedAt": "2026-12-18T02:20:00Z",
+  "dependsOn": [],
+  "deliverables": [
+    "packages/orm-engine/package.json",
+    "packages/orm-engine/src/index.ts",
+    "packages/orm-engine/src/fields.ts",
+    "packages/orm-engine/src/model.ts",
+    "packages/orm-engine/src/registry.ts",
+    "packages/orm-engine/src/recordset.ts",
+    "packages/orm-engine/src/schemaCompiler.ts",
+    "packages/orm-engine/src/ormEngine.test.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T02:20:00Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "architecture",
+    "corpusIds": ["QUR-067-003", "QUR-004-058", "TAU-EXO-18-21"],
+    "ontologyIds": ["ONT-ITQAN", "ONT-AMANAH", "ONT-TABAYYUN"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 4.9,
+      "kitabahAuditability": 4.9,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.8,
+      "weightedScore": 96.8,
+      "grade": "S"
+    },
+    "rationale": "Encapsulates Odoo-style model lifecycle, MRO inheritance, and security enforcement in an isolated, unit-tested ORM package."
+  }
+}

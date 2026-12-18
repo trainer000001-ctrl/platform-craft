@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/task.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "TASK-2026-017",
+  "planId": "PLAN-2026-006",
+  "title": "Phase 3: Field-Level Audit Trail Diffs (tracking=True), craft.thread Chatter & 3-Tier Multi-Company RBAC",
+  "description": "Implement automatic field-level before/after diff tracking (ir.audit.log + ir.audit.log.line / mail.tracking.value) for every tracked create/write/unlink mutation, craft.thread Chatter (mail.message + mail.activity) unified with Kitabah craft_decision_audit, and 3-tier security (res.users, res.groups, ir.model.access, ir.rule multi-company isolation).",
+  "addonScope": "packages/addon-base",
+  "ownerAgent": "Engineering Agent",
+  "priority": "P0",
+  "status": "done",
+  "createdAt": "2026-12-18T00:50:30Z",
+  "updatedAt": "2026-12-18T01:22:00Z",
+  "startedAt": "2026-12-18T01:08:00Z",
+  "completedAt": "2026-12-18T01:14:00Z",
+  "dependsOn": ["TASK-2026-016"],
+  "deliverables": [
+    "packages/addon-base/src/audit/auditEntities.ts",
+    "packages/addon-base/src/mail/mailEntities.ts",
+    "packages/addon-base/src/security/securityEntities.ts",
+    "apps/api/src/kernel/SecurityEngine.ts",
+    "apps/api/src/services/authSessionService.ts"
+  ],
+  "gateEvidence": [
+    {
+      "gate": "local",
+      "passed": true,
+      "verifiedAt": "2026-12-18T01:21:10Z"
+    }
+  ],
+  "corpusRef": {
+    "domain": "governance",
+    "corpusIds": ["QUR-002-282", "QUR-004-058", "QUR-042-038", "TAU-DEU-16-19"],
+    "ontologyIds": ["ONT-KITABAH", "ONT-AMANAH", "ONT-SHURA"],
+    "scoringMatrix": {
+      "corpusAlignment": 4.8,
+      "amanahSecurity": 5.0,
+      "kitabahAuditability": 5.0,
+      "mizanPrecision": 4.8,
+      "ihsanImpact": 4.8,
+      "weightedScore": 97.6,
+      "grade": "S"
+    },
+    "rationale": "Fulfills Kitabah and Amanah at field-level granularity by logging every old-to-new value mutation and enforcing least-privilege multi-company record rules."
+  }
+}
